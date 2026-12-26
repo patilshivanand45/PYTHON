@@ -1,0 +1,92 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Rahul",
+            "age": 20,
+            "course": "Python",
+            "marks": 85,
+            "city": "Pune"
+        },
+        {
+            "id": 2,
+            "name": "Amit",
+            "age": 21,
+            "course": "Java",
+            "marks": 78,
+            "city": "Mumbai"
+        },
+        {
+            "id": 3,
+            "name": "Priya",
+            "age": 20,
+            "course": "Python",
+            "marks": 92,
+            "city": "Pune"
+        },
+        {
+            "id": 4,
+            "name": "Siddhi",
+            "age": 23,
+            "course": "SQL",
+            "marks": 97,
+            "city": "Mumbai"
+        },
+        {
+            "id": 5,
+            "name": "Rohan",
+            "age": 19,
+            "course": "Java",
+            "marks": 65,
+            "city": "Pune"
+        },
+        {
+            "id": 6,
+            "name": "Sneha",
+            "age": 21,
+            "course": "Python",
+            "marks": 95,
+            "city": "Mumbai"
+        },
+        {
+            "id": 7,
+            "name": "Karan",
+            "age": 23,
+            "course": "SQL",
+            "marks": 72,
+            "city": "Delhi"
+        },
+        {
+            "id": 8,
+            "name": "Pooja",
+            "age": 20,
+            "course": "Java",
+            "marks": 81,
+            "city": "Pune"
+        },
+        {
+            "id": 9,
+            "name": "Vikas",
+            "age": 22,
+            "course": "Python",
+            "marks": 89,
+            "city": "Mumbai"
+        },
+        {
+            "id": 10,
+            "name": "Anjali",
+            "age": 19,
+            "course": "SQL",
+            "marks": 76,
+            "city": "Delhi"
+        },
+        {
+            "id": 11,
+            "name": "Rohit",
+            "age": 24,
+            "course": "Python",
+            "marks": 55,
+            "city": "Mumbai"
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+# Question: Write a Python program to check whether three given sides can form a valid triangle.
+a=int(input("Enter first side : "))
+b=int(input("Enter second side : "))
+c=int(input("Enter third side : "))
+
+if a+b>c and b+c>a and a+c>b:
+    print("Valid Triangle")
+else:
+    print("Invalid Triangle")

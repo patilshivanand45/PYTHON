@@ -1,0 +1,10 @@
+# Question: Write a Python program to print all factors of numbers from 1 to 10.
+
+for i in range(1,11):
+    print("Factors of",i)
+
+    for j in range(1,i+1):
+        if i%j==0:
+            print(j)
+        
+    print()

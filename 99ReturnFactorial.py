@@ -1,0 +1,17 @@
+# Question: Write a function that returns the factorial of a number.
+
+
+def factorial(num):
+    fact=1
+
+    for i in range(1,num+1):
+        fact=fact*i
+
+    return fact
+
+result = factorial(5)
+print("Factorial =", result)
+
+factorial(5)
+
+# Question: print(f"Factorial of {num} is {fact}")
